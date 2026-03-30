@@ -1,0 +1,15 @@
+{
+  "name": "bare-css",
+  "version": "1.0.0",
+  "description": "Minimal utility and component CSS framework",
+  "scripts": {
+    "build": "node minify.js"
+  },
+  "keywords": [],
+  "author": "Anirban Das",
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "clean-css": "^5.3.3"
+  }
+}
