@@ -12,15 +12,6 @@ Designed for dashboards, internal tools, CRUD apps, admin panels, and quick prot
 
 ## Install (CDN)
 
-Add this to your HTML:
-
-```html
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/USERNAME/bare-css@latest/dist/bare.min.css"
-/>
-```
-
 ## Docs / Preview
 
 ## Development
