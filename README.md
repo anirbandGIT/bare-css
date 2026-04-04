@@ -10,8 +10,28 @@ Designed for dashboards, internal tools, CRUD apps, admin panels, and quick prot
 
 ---
 
-## Install (CDN)
+## CDN
 
-## Docs / Preview
+Include directly in any project:
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/anirbandGIT/bare-css@v1.0.0/dist/bare.css">
+```
 
-## Development
+
+Minified version:
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/anirbandGIT/bare-css@v1.0.0/dist/bare.min.css">
+```
+
+
+## Preview
+
+Upcoming.
+
+## License
+
+MIT License
+
+## Author
+
+Anirban Das
